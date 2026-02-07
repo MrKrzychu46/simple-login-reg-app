@@ -52,9 +52,9 @@ Dane użytkowników są przechowywane wyłącznie w pamięci aplikacji (bez uży
 
 ### 1. Uruchomienie backendu
 W katalogu backend należy wykonać polecenie:
-
+```
 mvn spring-boot:run
-
+```
 Backend zostanie uruchomiony pod adresem:
 http://localhost:8080
 
@@ -62,10 +62,10 @@ http://localhost:8080
 
 ### 2. Uruchomienie frontendu
 W katalogu frontend należy wykonać polecenia:
-
+```
 npm install
 npm run dev
-
+```
 Frontend będzie dostępny pod adresem:
 http://localhost:5173
 
